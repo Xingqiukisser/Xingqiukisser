@@ -18,7 +18,7 @@ $\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
 🎐꒷꒦ [ᦓꪻ᥅ꪖ᭙](https://xingqiukisser.straw.page/) ⋆˚꩜｡ [ꪖꪻꪖ](https://casyuce.atabook.org/) ｡꩜˚⋆ ꒦꒷🎐
  <div ALIGN="CENTER"></div>
  
-ಇ [ᧁꪊꪀᦓ.ꪶꪮꪶ](https://guns.lol/pzcat) ಇ
+ಇ ^Vacant^ ಇ
 
 </div> 
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/cd3e0936-8928-4497-98b1-b400051a6071" />
