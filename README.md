@@ -65,10 +65,10 @@ $\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/0f53a4f6-83b0-43a6-90e2-ea65970bbf08" />
 
 <div>
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5e7aa1d1-dc2a-4d02-9775-6678bc82f995" /> <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/262580f0-16fd-4fc6-a14c-a7f165a8cb6d" />
+
 <div> </div>
   <div> </div>
- !!!<img width="540" height="23" alt="image" src="https://github.com/user-attachments/assets/c1a208eb-941b-45bb-bb23-1d07072896b3" />!!!
+
 <div> <img width="480" height="270" alt="aDWD2c" src="https://github.com/user-attachments/assets/8212f0e5-6388-433f-aea0-362267800406" />
 </div>
 <div align="center">
@@ -77,4 +77,9 @@ $\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
 
 <img width="400" height="140" alt="image" src="https://github.com/user-attachments/assets/c7d82069-826d-4d89-850b-139ecc31a666" />
 
- Special THANK YOU! - [@pt-hall-of-media's](https://github.com/pt-hall-of-media), [@ponytowncosplayers](https://github.com/ponytowncosplayers) , [@pt-walk-of-fame's](https://github.com/pt-walk-of-fame) , [@cosplaytown's](https://github.com/cosplaytown) , [@Pawtowns](https://github.com/paw-town) and [PT-rewards](@Ponytowns-rewards) Ponytown xingqiu!
+<table align="center"><th>
+<details><summary> Special </summary>  
+<br><p align="center"> 
+<br> Ponytowns xingqiu in:
+  
+  [@pt-hall-of-media](https://github.com/pt-hall-of-media), [@ponytowncosplayers](https://github.com/ponytowncosplayers) , [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) , [@cosplaytown](https://github.com/cosplaytown) , [@Pawtown](https://github.com/paw-town) and [@PT-rewards](@Ponytowns-rewards)
