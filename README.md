@@ -78,7 +78,7 @@ $\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
 <img width="400" height="140" alt="image" src="https://github.com/user-attachments/assets/c7d82069-826d-4d89-850b-139ecc31a666" />
 
 <th>
-<details><summary> Awards </summary>  
+<details><summary> $\color{skyblue}{\text{Awards}}$ </summary>  
 <br><p align="center"> 
 <br> Ponytowns xingqiu in:
   
