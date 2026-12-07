@@ -77,9 +77,11 @@ $\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
 
 <img width="400" height="140" alt="image" src="https://github.com/user-attachments/assets/c7d82069-826d-4d89-850b-139ecc31a666" />
 
-<table align="center"><th>
-<details><summary> Special </summary>  
+<th>
+<details><summary> Awards </summary>  
 <br><p align="center"> 
 <br> Ponytowns xingqiu in:
   
   [@pt-hall-of-media](https://github.com/pt-hall-of-media), [@ponytowncosplayers](https://github.com/ponytowncosplayers) , [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) , [@cosplaytown](https://github.com/cosplaytown) , [@Pawtown](https://github.com/paw-town) and [@PT-rewards](@Ponytowns-rewards)
+
+  a huge thank you !!
