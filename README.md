@@ -88,4 +88,3 @@ $\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
 
   special hehe: 
   <div> <img width="224" height="31" alt="Screenshot 2026-12-08 192322" src="https://github.com/user-attachments/assets/c6e4c63a-4b19-4ae2-ba09-e66287f408e2" /> 
-<div> in pt-everypony !! </div>
