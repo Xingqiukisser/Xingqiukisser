@@ -4,7 +4,8 @@
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/57833324-0c5f-4cf7-835c-cbd358431bfd" "width="100"></td>
-   <td> $\color{#b6e0fc}{\text{"I love My boyfriend Xingqiu." Like really much.....yknow."}}$ </td>
+   <td> $\color{#b6e0fc}{\text{"I love My boyfriend}}$
+     $\color{#b6e0fc}{\text{Xingqiu." Like really much.....yknow."}}$ </td>
 </td>
 
 </table>
