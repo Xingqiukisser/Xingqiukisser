@@ -19,7 +19,7 @@
 $\color{#b6e0fc}{\text{❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ 𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭 𝓽𝓸 𝓹𝓪𝓻𝓽  ᨳ﹅ .}}$
 <div Align="center">
 
-🎐꒷꒦ [ᦓꪻ᥅ꪖ᭙](https://xingqiukisser.straw.page/) ⋆˚꩜｡ [ꪖꪻꪖ](https://casyuce.atabook.org/) ｡꩜˚⋆ ꒦꒷🎐
+🎐꒷꒦ [ᦓꪻ᥅ꪖ᭙](https://xingqiukisser.straw.page/) ⋆˚꩜｡ [ꪖꪻꪖ](https://casyuce.atabook.org/) ｡꩜˚⋆ [ᠻꪖꪀᦔꪮꪑᦓ](https://listography.com/Xingqiukisser?m=0580652416) ꒦꒷🎐
  <div ALIGN="CENTER"></div>
  
 ಇ <p align="center"> <img src="https://komarev.com/ghpvc/?username=Xingqiukisser&label=Xingyun%20supporter&color=b6e0fc&style=flat" alt="Xingyun" /> </p> ಇ
