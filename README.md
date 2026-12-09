@@ -3,7 +3,7 @@
 <div Align= "center">
 <table>
   <tr>
-    <td><img width="150" height="150" alt="Removal-619" src="https://github.com/user-attachments/assets/1f32f708-1d5e-4b39-980b-be2383c6af12" />
+    <td><img width="250" height="250" alt="Removal-619" src="https://github.com/user-attachments/assets/1f32f708-1d5e-4b39-980b-be2383c6af12" />
 
 </td>
    <td> <div Align= "center"> $\color{#b6e0fc}{\text{"I ɾҽαʅʅყ ʅσʋҽ ɱყ Ⴆσყϝɾιҽɳԃ}}$
