@@ -4,8 +4,8 @@
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/57833324-0c5f-4cf7-835c-cbd358431bfd" "width="100"></td>
-   <td> $\color{#b6e0fc}{\text{"I love My boyfriend}}$
-     $\color{#505db0}{\text{Xingqiu.”}}$ </td>
+   <td> $\color{#b6e0fc}{\text{"𝕀 𝕣𝕖𝕒𝕝𝕝𝕪 𝕝𝕠𝕧𝕖 𝕞𝕪 𝕓𝕠𝕪𝕗𝕣𝕚𝕖𝕟𝕕}}$
+     $\color{#505db0}{\text{𝕩𝕚𝕟𝕘𝕢𝕚𝕦.”}}$ </td>
 </td>
 
 </table>
@@ -13,7 +13,7 @@
 <div></div>
 <p></p>
 
-$\color{#b6e0fc}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to part..?  ᨳ﹅ .}}$
+$\color{#b6e0fc}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ 𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭 𝓽𝓸 𝓹𝓪𝓻𝓽  ᨳ﹅ .}}$
 <div Align="center">
 
 🎐꒷꒦ [ᦓꪻ᥅ꪖ᭙](https://xingqiukisser.straw.page/) ⋆˚꩜｡ [ꪖꪻꪖ](https://casyuce.atabook.org/) ｡꩜˚⋆ ꒦꒷🎐
