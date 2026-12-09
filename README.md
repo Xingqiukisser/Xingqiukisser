@@ -7,7 +7,7 @@
 
 </td>
    <td> <div Align= "center"> $\color{#b6e0fc}{\text{"I ɾҽαʅʅყ ʅσʋҽ ɱყ Ⴆσყϝɾιҽɳԃ}}$
-     $\color{#505db0}{\text{xιɳɠϙιυ.”}}$ </td>
+     <div align= " Center"> $\color{#505db0}{\text{xιɳɠϙιυ.”}}$ </td>
 </td>
 
 </table>
