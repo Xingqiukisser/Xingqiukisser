@@ -4,7 +4,7 @@
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/57833324-0c5f-4cf7-835c-cbd358431bfd" "width="100"></td>
-   <td> $\color{skyblue}{\text{"I love My boyfriend Xingqiu." Like really much.....yknow."}}$ </td>
+   <td> $\color{#b6e0fc}{\text{"I love My boyfriend Xingqiu." Like really much.....yknow."}}$ </td>
 </td>
 
 </table>
@@ -12,7 +12,7 @@
 <div></div>
 <p></p>
 
-$\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to part..?  ᨳ﹅ .}}$
+$\color{#b6e0fc}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to part..?  ᨳ﹅ .}}$
 <div Align="center">
 
 🎐꒷꒦ [ᦓꪻ᥅ꪖ᭙](https://xingqiukisser.straw.page/) ⋆˚꩜｡ [ꪖꪻꪖ](https://casyuce.atabook.org/) ｡꩜˚⋆ ꒦꒷🎐
@@ -78,7 +78,7 @@ $\color{skyblue}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
 <img width="400" height="140" alt="image" src="https://github.com/user-attachments/assets/c7d82069-826d-4d89-850b-139ecc31a666" />
 
 <th>
-<details><summary> $\color{skyblue}{\text{Awards}}$ </summary>  
+<details><summary> $\color{#b6e0fc}{\text{Awards}}$ </summary>  
 <br><p align="center"> 
 <br> Ponytowns xingqiu in:
   
