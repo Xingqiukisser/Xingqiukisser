@@ -87,4 +87,5 @@ $\color{#b6e0fc}{\text{ ❄    ‎꒰ᐢ. .ᐢ꒱       𓂁 ♒︎ destined to 
   a huge thank you !!
 
   special hehe: 
-  <div> <img width="224" height="31" alt="Screenshot 2026-12-08 192322" src="https://github.com/user-attachments/assets/c6e4c63a-4b19-4ae2-ba09-e66287f408e2" /> 
+  <div> <img width="224" height="31" alt="Screenshot 2026-12-08 192322" src="https://github.com/user-attachments/assets/c6e4c63a-4b19-4ae2-ba09-e66287f408e2" /> <div></div>
+<img width="319" height="32" alt="Screenshot 2026-12-09 101745" src="https://github.com/user-attachments/assets/7c5e892a-e6f8-44c7-81e3-2eebd69b974c" />
