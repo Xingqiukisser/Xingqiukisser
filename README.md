@@ -84,6 +84,6 @@ $\color{#b6e0fc}{\text{𓏲 ๋࣭ ࣪ ˖🎐 𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭 �
   <div> <img width="224" height="31" alt="Screenshot 2026-12-08 192322" src="https://github.com/user-attachments/assets/c6e4c63a-4b19-4ae2-ba09-e66287f408e2" /> <div></div>
 <img width="319" height="32" alt="Screenshot 2026-12-09 101745" src="https://github.com/user-attachments/assets/7c5e892a-e6f8-44c7-81e3-2eebd69b974c" />
 <div></div><img width="223" height="71" alt="image" src="https://github.com/user-attachments/assets/715a8ed3-6468-482d-91d5-0b8f29066954" />
-
+One of [the tempist'](https://github.com/THE-TEMPIST) Popular ponies!
 
  <p align="center"> a huge thank you !!
