@@ -68,7 +68,8 @@ $\color{#b6e0fc}{\text{𓏲 ๋࣭ ࣪ ˖🎐 𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭 �
 <img width="400" height="140" alt="image" src="https://github.com/user-attachments/assets/c7d82069-826d-4d89-850b-139ecc31a666" />
 
 <th>
-<details><summary> $\color{#b6e0fc}{\text{Awards}}$ </summary>  
+<details><summary> $\color{#b6e0fc}{\text{ᗩᗯᗩRᗪS
+  }}$ </summary>  
 <br><p align="center"> 
 <br> Ponytowns xingqiu in:
 <div> </div> <img width="850" height="150" alt="tumblr_a4dae69a8bc49c28aa568cbc2e2d2a8e_a3c57217_1280" src="https://github.com/user-attachments/assets/5792af0f-ac05-4644-ab5c-03843dbcc7c3" />
