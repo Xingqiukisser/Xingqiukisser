@@ -89,9 +89,9 @@ $\color{#b6e0fc}{\text{𓏲 ๋࣭ ࣪ ˖🎐 𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭 �
 </div>
 
 <div></div><img width="223" height="71" alt="image" src="https://github.com/user-attachments/assets/715a8ed3-6468-482d-91d5-0b8f29066954" />
-<div></div> [<img width="439" height="30" alt="Screenshot 2026-12-18 172610" src="https://github.com/user-attachments/assets/735c05c8-3046-4fbd-a722-4a4c3241827d" />](https://github.com/Knox-Event)
+<div></div> <img width="439" height="30" alt="Screenshot 2026-12-18 172610" src="https://github.com/user-attachments/assets/735c05c8-3046-4fbd-a722-4a4c3241827d" />
 
-    
+  $\color{#b6e0fc}{\text{In the}}$ [Knox's event](https://github.com/Knox-Event) $\color{#505db0}{\text{as survivor!}}$
 $\color{#b6e0fc}{\text{One of}}$ [the tempist'](https://github.com/THE-TEMPIST) $\color{#505db0}{\text{Popular Ponies}}$
 
  <p align="center"> a huge thank you !!
