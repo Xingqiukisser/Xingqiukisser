@@ -79,7 +79,7 @@ $\color{#b6e0fc}{\text{𓏲 ๋࣭ ࣪ ˖🎐 𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭 �
 </div>
 
   
-  [@pt-hall-of-media](https://github.com/pt-hall-of-media), [@ponytowncosplayers](https://github.com/ponytowncosplayers) , [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) , [@cosplaytown](https://github.com/cosplaytown) , [@Pawtown](https://github.com/paw-town) , [@PT-rewards](@Ponytowns-rewards) , [pt-everypony](https://github.com/pt-everypony) , [pt-fandoms](https://github.com/pt-fandom) [PT-collective](https://github.com/PonyTown-collective) , [bunny-town](https://github.com/Bunny-town) and [r0ttingeyes](https://github.com/pts-r0ttingeyes)
+  [@pt-hall-of-media](https://github.com/pt-hall-of-media), [@ponytowncosplayers](https://github.com/ponytowncosplayers) , [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) , [@cosplaytown](https://github.com/cosplaytown) , [@Pawtown](https://github.com/paw-town) , [@PT-rewards](@Ponytowns-rewards) , [pt-everypony](https://github.com/pt-everypony) , [pt-fandoms](https://github.com/pt-fandom) , [PT-collective](https://github.com/PonyTown-collective) , [bunny-town](https://github.com/Bunny-town) and [r0ttingeyes](https://github.com/pts-r0ttingeyes)
 
   special hehe: 
   <div> <img width="224" height="31" alt="Screenshot 2026-12-08 192322" src="https://github.com/user-attachments/assets/c6e4c63a-4b19-4ae2-ba09-e66287f408e2" /> <div></div>
